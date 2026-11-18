@@ -3,7 +3,7 @@ Contributors: rajeshsingh520
 Tags: shipping calculator, shipping estimate, shipping cost, check WooCommerce pincode, check WooCommerce shipping
 Requires at least: 4.7
 Tested up to: 7.1
-Stable tag: 1.3.49.96
+Stable tag: 1.3.49.97
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -151,6 +151,9 @@ Go to **WooCommerce → Settings → Shipping Calculator** and set **Enable calc
 The calculator will remain hidden on all other products unless you explicitly enable it for them.
 
 == Changelog ==
+
+= 1.3.49.97 =
+* WPML transalation issue fixed for 'Disable shipping cost' and 'When no product variation is selected' options
 
 = 1.3.49.96 =
 * Global option to enable or disable calculator on product by default

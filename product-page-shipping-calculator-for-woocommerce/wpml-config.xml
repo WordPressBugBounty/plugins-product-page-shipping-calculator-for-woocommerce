@@ -9,5 +9,9 @@
         <key name="pi_ppscw_badge_text"/>
         <key name="pi_ppscw_popup_update_address_title"/>
         <key name="pi_ppscw_details_saved"/>
+        <key name="pi_ppscw_select_variation_msg"/>
     </admin-texts>
+    <custom-fields>
+        <custom-field action="copy">pisol_disable_shipping_calculator</custom-field>
+    </custom-fields>
 </wpml-config>
