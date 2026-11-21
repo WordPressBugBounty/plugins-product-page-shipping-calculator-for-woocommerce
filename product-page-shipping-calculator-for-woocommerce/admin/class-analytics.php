@@ -1,6 +1,6 @@
 <?php
 /**
- * v2.0
+ * v2.1
  */
 
 
@@ -296,6 +296,6 @@ class Pi_shipping_calc_Analytics{
 
 new Pi_shipping_calc_Analytics(
     'WooCommerce Shipping Calculator',
-    'product-page-shipping-calculator-for-woocommerce/pisol-product-page-shipping-calculator-woocommerce.php',
+    PISOL_PRODUCT_PAGE_SHIPPING_CALCULATOR_WOOCOMMERCE_BASE_NAME,
     PISOL_PRODUCT_PAGE_SHIPPING_CALCULATOR_WOOCOMMERCE_VERSION
 );
