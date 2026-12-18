@@ -2,8 +2,8 @@
 Contributors: rajeshsingh520
 Tags: shipping calculator, shipping estimate, shipping cost, check WooCommerce pincode, check WooCommerce shipping
 Requires at least: 4.7
-Tested up to: 7.1
-Stable tag: 1.3.49.99
+Tested up to: 7.2
+Stable tag: 1.3.60
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -151,6 +151,10 @@ Go to **WooCommerce → Settings → Shipping Calculator** and set **Enable calc
 The calculator will remain hidden on all other products unless you explicitly enable it for them.
 
 == Changelog ==
+
+= 1.3.60 =
+* Tested for WC 11.3.0
+* Tested for WP 7.2.0
 
 = 1.3.49.99 =
 * [fixed] Plugin not deactivating when the base folder name was changed
