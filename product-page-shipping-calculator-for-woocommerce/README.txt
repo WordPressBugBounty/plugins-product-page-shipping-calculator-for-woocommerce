@@ -3,13 +3,17 @@ Contributors: rajeshsingh520
 Tags: shipping calculator, shipping estimate, shipping cost, check WooCommerce pincode, check WooCommerce shipping
 Requires at least: 4.7
 Tested up to: 7.2
-Stable tag: 1.3.60
+Stable tag: 1.3.61
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 This plugin allows you to show the shipping methods available on the product page for WooCommerce, so customers can see if shipping is available to their location and at what cost.
 
 == Description ==
+
+This plugin allows you to show the shipping methods available on the product page for WooCommerce, so customers can see if shipping is available to their location and at what cost.
+
+https://www.youtube.com/watch?v=q0hmLHDI6xg&rel=0 
 
 &#9989; Allow your customers to **calculate shipping** before adding the product to the cart.
 
@@ -151,6 +155,9 @@ Go to **WooCommerce → Settings → Shipping Calculator** and set **Enable calc
 The calculator will remain hidden on all other products unless you explicitly enable it for them.
 
 == Changelog ==
+
+= 1.3.61 =
+* Intro video
 
 = 1.3.60 =
 * Tested for WC 11.3.0
